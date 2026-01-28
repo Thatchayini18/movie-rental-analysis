@@ -78,8 +78,3 @@ The goal was to understand customer behavior, film inventory, staff efficiency, 
 ✅ Strengthened skills in SQL, DAX, Power BI, and Data Storytelling 
 ✅ Transformed raw data into actionable business insights
 
-👨‍💻 Author  
-*Akarsh Dwivedi*  
-🔗 [LinkedIn](https://www.linkedin.com/in/akarshdwivedi/)  
-
-⭐ If you liked this project, don’t forget to star the repository!
